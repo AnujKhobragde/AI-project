@@ -1,0 +1,3 @@
+# Optional dependencies
+matplotlib==3.8.2  # For comparison plots (if added to GUI)
+
